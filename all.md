@@ -5118,6 +5118,7 @@
 * 2026-07: 210.2
 * 2026-08: 212.3
 * 2026-09: 215.5
+* 2026-10: 218.2
 
 # Labour Force and Employment-Unemployment Labour Statistics-Unemployment-Level of Education-G.C.E.(O-L)
 
@@ -5661,6 +5662,7 @@
 * 2026-07: 209.2
 * 2026-08: 213.1
 * 2026-09: 214.2
+* 2026-10: 217.2
 
 # International Investment Position-Other Investments IIP - Other Investments- Other accounts payable -Liabilities
 
@@ -14345,6 +14347,7 @@
 * 2026-07: 10.4
 * 2026-08: 10.8
 * 2026-09: 11.3
+* 2026-10: 12.0
 
 # Industry and Housing-Index of Industrial Production Wearing apparel - Change
 
@@ -23356,6 +23359,7 @@
 * 2026-07: 208.4
 * 2026-08: 210.8
 * 2026-09: 213.3
+* 2026-10: 215.7
 
 # Labour Force and Employment-Employment Labour Statistics-Employment Services (as a Pct. of Total Employment)
 
@@ -26924,6 +26928,7 @@
 * 2026-07: 5.0
 * 2026-08: 5.0
 * 2026-09: 5.0
+* 2026-10: 5.0
 
 # National Accounts-GDP at Constant Prices - Base Year 2002 GDP - Constant (2002) Prices - Agriculture - Paddy
 
@@ -28214,6 +28219,7 @@
 * 2026-07: 202.7
 * 2026-08: 204.5
 * 2026-09: 206.7
+* 2026-10: 207.5
 
 # National Accounts-GDP at Current Prices - Base Year 2002 GDP - Current Prices (2002 Series) - Services - Banking Insurance and Real Estate etc.
 
@@ -30237,6 +30243,7 @@
 * 2026-07: 192.6
 * 2026-08: 192.6
 * 2026-09: 192.6
+* 2026-10: 192.6
 
 # Education-University Education Admitted for University Education - Female
 
@@ -34463,6 +34470,7 @@
 * 2026-07: 13492.0
 * 2026-08: 13513.5
 * 2026-09: 13513.5
+* 2026-10: 13513.6
 
 # Agriculture-Paddy Paddy Net Extent Harvested - Uva
 
@@ -47281,6 +47289,7 @@
 * 2026-07: 140.5
 * 2026-08: 140.3
 * 2026-09: 140.1
+* 2026-10: 139.6
 
 # Central Government Finance-Debt Statistics EDS -Direct Investment - Intercompany Lending
 
@@ -48659,6 +48668,7 @@
 * 2026-07: 9.0
 * 2026-08: 9.9
 * 2026-09: 10.3
+* 2026-10: 10.9
 
 # Banking Sector-Licensed Commercial Banks Licensed Commercial Banks- Number of Banks KALUTARA
 
@@ -56076,6 +56086,7 @@
 * 2026-07: 8.5
 * 2026-08: 10.3
 * 2026-09: 10.4
+* 2026-10: 11.4
 
 # National Accounts-GDP at Constant Prices - Base Year 2010 GDP - Constant (2010) Prices - Agriculture Forestry and Fishing - Growing of Tea (Green leaves)
 
@@ -56596,6 +56607,7 @@
 * 2026-07: 76.7
 * 2026-08: 76.6
 * 2026-09: 76.5
+* 2026-10: 76.2
 
 # Transport-Road Network Road Kilometerage-Galle-Class D
 
@@ -62702,6 +62714,7 @@
 * 2026-07: 6.3
 * 2026-08: 6.9
 * 2026-09: 7.7
+* 2026-10: 7.4
 
 # Transport-Road Network Road Kilometerage-Nuwara Eliya-Total
 

@@ -5924,12 +5924,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	210.2
 2026-08	212.3
 2026-09	215.5
+2026-10	218.2
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Labour Force and Employment-Unemployment Labour Statistics-Unemployment-Level of Education-G.C.E.(O-L)
@@ -6574,12 +6575,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	209.2
 2026-08	213.1
 2026-09	214.2
+2026-10	217.2
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 International Investment Position-Other Investments IIP - Other Investments- Other accounts payable -Liabilities
@@ -17049,12 +17051,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	10.4
 2026-08	10.8
 2026-09	11.3
+2026-10	12.0
 
 Source: cbsl
 Frequency: Monthly
 Unit: %
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Industry and Housing-Index of Industrial Production Wearing apparel - Change
@@ -27813,12 +27816,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	208.4
 2026-08	210.8
 2026-09	213.3
+2026-10	215.7
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Labour Force and Employment-Employment Labour Statistics-Employment Services (as a Pct. of Total Employment)
@@ -31857,12 +31861,13 @@ Wages and Indices-Public Sector Wage Rate Index Public Sector Wage Rate Index (2
 2026-07	5.0
 2026-08	5.0
 2026-09	5.0
+2026-10	5.0
 
 Source: cbsl
 Frequency: Monthly
 Unit: %
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 National Accounts-GDP at Constant Prices - Base Year 2002 GDP - Constant (2002) Prices - Agriculture - Paddy
@@ -33467,12 +33472,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	202.7
 2026-08	204.5
 2026-09	206.7
+2026-10	207.5
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 National Accounts-GDP at Current Prices - Base Year 2002 GDP - Current Prices (2002 Series) - Services - Banking Insurance and Real Estate etc.
@@ -35959,12 +35965,13 @@ Wages and Indices-Public Sector Wage Rate Index Public Sector Wage Rate Index (2
 2026-07	192.6
 2026-08	192.6
 2026-09	192.6
+2026-10	192.6
 
 Source: cbsl
 Frequency: Monthly
 Unit: Rupees
 Scale: Index Value
-Footnotes: {'Sector': 'Monetary Sector', 'Source': '', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Monetary Sector', 'Source': '', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Education-University Education Admitted for University Education - Female
@@ -40792,12 +40799,13 @@ Wages and Indices-Formal Private Sector Wage Rate Index Formal Private Sector Wa
 2026-07	13492.0
 2026-08	13513.5
 2026-09	13513.5
+2026-10	13513.6
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'Department of Labour', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': 'Two months'}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'Department of Labour', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': 'Two months'}
 --------------------------------
 
 Agriculture-Paddy Paddy Net Extent Harvested - Uva
@@ -55810,12 +55818,13 @@ Wages and Indices-Formal Private Sector Wage Rate Index Formal Private Sector Wa
 2026-07	140.5
 2026-08	140.3
 2026-09	140.1
+2026-10	139.6
 
 Source: cbsl
 Frequency: Monthly
 Unit: Index Value
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'Department of Labour', 'GeoArea': 'National', 'Note': 'Based on CCPI (2006/07=100)', 'Data last updated': '2026-10-29', 'Update frequency': 'Two months'}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'Department of Labour', 'GeoArea': 'National', 'Note': 'Based on CCPI (2006/07=100)', 'Data last updated': '2026-11-30', 'Update frequency': 'Two months'}
 --------------------------------
 
 Central Government Finance-Debt Statistics EDS -Direct Investment - Intercompany Lending
@@ -57506,12 +57515,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	9.0
 2026-08	9.9
 2026-09	10.3
+2026-10	10.9
 
 Source: cbsl
 Frequency: Monthly
 Unit: %
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Banking Sector-Licensed Commercial Banks Licensed Commercial Banks- Number of Banks KALUTARA
@@ -66400,12 +66410,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	8.5
 2026-08	10.3
 2026-09	10.4
+2026-10	11.4
 
 Source: cbsl
 Frequency: Monthly
 Unit: %
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 National Accounts-GDP at Constant Prices - Base Year 2010 GDP - Constant (2010) Prices - Agriculture Forestry and Fishing - Growing of Tea (Green leaves)
@@ -67020,12 +67031,13 @@ Wages and Indices-Public Sector Wage Rate Index Public Sector Wage Rate Index (2
 2026-07	76.7
 2026-08	76.6
 2026-09	76.5
+2026-10	76.2
 
 Source: cbsl
 Frequency: Monthly
 Unit: Rupees
 Scale: Index Value
-Footnotes: {'Sector': 'Monetary Sector', 'Source': '', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Monetary Sector', 'Source': '', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Transport-Road Network Road Kilometerage-Galle-Class D
@@ -74223,12 +74235,13 @@ Wages and Indices-Informal Private Sector Wage Rate Index Informal Private Secto
 2026-07	6.3
 2026-08	6.9
 2026-09	7.7
+2026-10	7.4
 
 Source: cbsl
 Frequency: Monthly
 Unit: %
 Scale:  
-Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-10-29', 'Update frequency': ''}
+Footnotes: {'Sector': 'Real Sector', 'Source': 'CBSL', 'GeoArea': 'National', 'Note': '', 'Data last updated': '2026-11-30', 'Update frequency': ''}
 --------------------------------
 
 Transport-Road Network Road Kilometerage-Nuwara Eliya-Total
