@@ -7261,7 +7261,7 @@
 * 2025-07: 6.3
 * 2025-08: 7.9
 * 2025-09: 4.8
-* 2025-10: 4.8
+* 2025-10: 4.9
 * 2025-11: 5.9
 * 2025-12: 4.4
 * 2026-01: 4.4
@@ -7273,6 +7273,7 @@
 * 2026-07: 0.2
 * 2026-08: 1.3
 * 2026-09: 4.4
+* 2026-10: 0.6
 
 # National Accounts-GDP at Constant Prices - Base Year 2010 GDP - Constant (2010) Prices - Agriculture, Forestry and Fishing - Animal Production
 
@@ -10503,7 +10504,7 @@
 * 2025-07: 108.9
 * 2025-08: 109.7
 * 2025-09: 96.6
-* 2025-10: 104.6
+* 2025-10: 105.3
 * 2025-11: 94.9
 * 2025-12: 98.8
 * 2026-01: 105.8
@@ -10515,6 +10516,7 @@
 * 2026-07: 94.3
 * 2026-08: 98.1
 * 2026-09: 94.1
+* 2026-10: 92.2
 
 # Transport-Road Network Road Kilometerage-Monaragala-Class C
 
@@ -12836,7 +12838,7 @@
 * 2025-07: 88.4
 * 2025-08: 86.8
 * 2025-09: 74.1
-* 2025-10: 82.1
+* 2025-10: 82.3
 * 2025-11: 80.2
 * 2025-12: 73.3
 * 2026-01: 76.4
@@ -12848,6 +12850,7 @@
 * 2026-07: 73.0
 * 2026-08: 71.8
 * 2026-09: 75.4
+* 2026-10: 71.5
 
 # Transport-Road Network Road Kilometerage-Ampara-Class B
 
@@ -14456,7 +14459,7 @@
 * 2025-07: 16.2
 * 2025-08: 14.6
 * 2025-09: 0.2
-* 2025-10: 13.7
+* 2025-10: 14.5
 * 2025-11: 3.7
 * 2025-12: 7.4
 * 2026-01: 12.5
@@ -14468,6 +14471,7 @@
 * 2026-07: -13.4
 * 2026-08: -10.6
 * 2026-09: -2.6
+* 2026-10: -12.4
 
 # Balance of Payments-Capital Account BOP - Capital Account (net)
 
@@ -17183,6 +17187,7 @@
 * 2026-07: 70.6
 * 2026-08: 82.1
 * 2026-09: 79.2
+* 2026-10: 82.4
 
 # Central Government Finance-Debt Statistics External Debt Statistics (EDS) - Outstanding Total External Debt
 
@@ -17658,7 +17663,7 @@
 * 2025-07: 99.4
 * 2025-08: 93.0
 * 2025-09: 104.2
-* 2025-10: 101.3
+* 2025-10: 101.4
 * 2025-11: 103.9
 * 2025-12: 107.4
 * 2026-01: 107.9
@@ -17670,6 +17675,7 @@
 * 2026-07: 109.5
 * 2026-08: 100.9
 * 2026-09: 106.9
+* 2026-10: 106.6
 
 # Agriculture-Subsidiary Food Crops ARECANUT Production
 
@@ -31149,6 +31155,7 @@
 * 2026-07: 121.2
 * 2026-08: 125.7
 * 2026-09: 129.4
+* 2026-10: 126.6
 
 # Transport-Road Network Road Kilometerage-Nuwara Eliya-Class D
 
@@ -35208,7 +35215,7 @@
 * 2025-07: 114.5
 * 2025-08: 118.5
 * 2025-09: 122.0
-* 2025-10: 127.3
+* 2025-10: 127.1
 * 2025-11: 112.4
 * 2025-12: 105.2
 * 2026-01: 115.4
@@ -35220,6 +35227,7 @@
 * 2026-07: 121.7
 * 2026-08: 123.0
 * 2026-09: 122.1
+* 2026-10: 128.3
 
 # Interest Rates-Commercial Bank Lending and Deposit Rates Average Weighted Deposit Rate
 
@@ -48922,6 +48930,7 @@
 * 2026-07: 10.1
 * 2026-08: 8.5
 * 2026-09: 2.7
+* 2026-10: 5.1
 
 # National Accounts-GDP at Current Prices - Base Year 2002 GDP - Exp. at Current MP (2002 Series) - Consumption - PCE - Housing, Water, Electricity, Gas and ot
 
@@ -50325,6 +50334,7 @@
 * 2026-07: 111.5
 * 2026-08: 110.1
 * 2026-09: 110.4
+* 2026-10: 110.2
 
 # Transport-Road Network Road Kilometerage-Ratnapura-Class E
 
@@ -51961,6 +51971,7 @@
 * 2026-07: -6.0
 * 2026-08: 10.0
 * 2026-09: 129.9
+* 2026-10: 16.6
 
 # Banking Sector-Licensed Specialised Banks Licensed Specialised Banks- Contingencies
 
@@ -53423,7 +53434,7 @@
 * 2025-07: 15.9
 * 2025-08: 10.3
 * 2025-09: 18.9
-* 2025-10: 23.8
+* 2025-10: 23.6
 * 2025-11: 13.1
 * 2025-12: 0.4
 * 2026-01: 3.6
@@ -53435,6 +53446,7 @@
 * 2026-07: 6.3
 * 2026-08: 3.8
 * 2026-09: 0.1
+* 2026-10: 0.9
 
 # National Accounts-GDP at Current Prices - Base Year 2002 GDP - Current Prices (2002 Series) - Industry - Manufacturing - Factory Industry
 
@@ -56387,6 +56399,7 @@
 * 2026-07: -19.3
 * 2026-08: 2.0
 * 2026-09: -6.9
+* 2026-10: 1.0
 
 # Transport-SLTB or Regional Bus Companies SLTB - Regional Bus Companies-Passenger Kilometers-All Island
 
@@ -57772,6 +57785,7 @@
 * 2026-07: -3.6
 * 2026-08: -2.4
 * 2026-09: 0.5
+* 2026-10: 0.3
 
 # Transport-Road Network Road Kilometerage-Badulla-Class D
 
@@ -57924,7 +57938,7 @@
 * 2025-07: 5.2
 * 2025-08: 1.6
 * 2025-09: -4.0
-* 2025-10: 8.2
+* 2025-10: 8.4
 * 2025-11: 3.4
 * 2025-12: -4.8
 * 2026-01: 2.5
@@ -57936,6 +57950,7 @@
 * 2026-07: -17.5
 * 2026-08: -17.3
 * 2026-09: 1.8
+* 2026-10: -13.0
 
 # Transport-Road Network Road Kilometerage-Anuradhapura-Class C
 
