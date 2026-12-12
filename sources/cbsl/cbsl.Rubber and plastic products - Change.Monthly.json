@@ -11,15 +11,15 @@
     "Source": "Department of Census and Statistics",
     "GeoArea": "National",
     "Note": "",
-    "Data last updated": "2026-11-13",
+    "Data last updated": "2026-12-11",
     "Update frequency": ""
   },
   "summary_statistics": {
-    "n": 117,
+    "n": 118,
     "min_t": "2017-01-01",
-    "max_t": "2026-09-01",
+    "max_t": "2026-10-01",
     "min_value": 8.6,
-    "max_value": -6.9
+    "max_value": 1.0
   },
   "cleaned_data": {
     "2017-01-01": 8.6,
@@ -138,7 +138,8 @@
     "2026-06-01": -8.6,
     "2026-07-01": -19.3,
     "2026-08-01": 2.0,
-    "2026-09-01": -6.9
+    "2026-09-01": -6.9,
+    "2026-10-01": 1.0
   },
   "raw_data": {
     "1967-Jan": " ",
@@ -858,7 +859,7 @@
     "2026-Jul": "-19.30",
     "2026-Aug": "2.00",
     "2026-Sep": "-6.90",
-    "2026-Oct": " ",
+    "2026-Oct": "1.00",
     "2026-Nov": " ",
     "2026-Dec": " ",
     "2027-Jan": " "
